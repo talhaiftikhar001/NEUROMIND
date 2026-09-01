@@ -468,6 +468,8 @@ def classify():
     except Exception as e:
         print(f"❌ Classification exception: {str(e)}")
         import traceback
+import utils.transport
+import utils.session
         traceback.print_exc()
         return jsonify({
             'success': False,
